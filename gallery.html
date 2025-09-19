@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery - MOVES Mobile Veterinary Services</title>
+    <meta name="description" content="View our gallery of mobile veterinary services in action, helping farm animals in rural communities.">
+          <meta name="keywords" content="mobile vet Deoria, veterinary services, cow treatment Deoria, buffalo medicine online, Gay ke doodh badhane ka dawa , 
+      24 ghante emergency veterinary service, animal doctor at home, Best animal doctor,veterinary medicine for cow buffalo, online cow medicine, cow calcium bolus online, gaye ka ilaaj, mobile veterinary store, pashu dava home delivery">
+  <meta name="robots" content="index, follow">
+    <meta name="author" content="MOVES">
+    <meta name="theme-color" content="#E30613">
+    <meta name="msapplication-navbutton-color" content="#E30613">
+    <meta name="apple-mobile-web-app-status-bar-style" content="#E30613">
+
+    <meta property="og:title" content="Gallery - MOVES Mobile Veterinary Services">
+    <meta property="og:description" content="View our gallery of mobile veterinary services in action, helping farm animals in rural communities.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="./img_animal/hero-mobile-van.jpg">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:site" content="@moves_vet">
+    <meta name="twitter:image" content="./img_animal/hero-mobile-van.jpg">
+
+    <link rel="icon" type="image/png" href="./logo/logo_bg.png" />
+    <link rel="apple-touch-icon" href="./logo/logo_bg.png" />
+
+    <link rel="stylesheet" href="./css/tailwind.min.css">
+    <link rel="stylesheet" href="style.css">
+   
+<style>
+  /* Loading spinner animation */
+  .loader {
+    border-top-color: #3B82F6;
+    -webkit-animation: spinner 1.5s linear infinite;
+    animation: spinner 1.5s linear infinite;
+  }
+  
+  @-webkit-keyframes spinner {
+    0% { -webkit-transform: rotate(0deg); }
+    100% { -webkit-transform: rotate(360deg); }
+  }
+  
+  @keyframes spinner {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+  }
+</style>
+</head>
+<body class="bg-background text-foreground">
+    <nav id="navbar" class="bg-background border-b border-border sticky top-0 z-50 shadow-soft">
+        <div class="container mx-auto px-4">
+            <div class="flex items-center justify-between h-16">
+                <a href="index.html" class="flex items-center space-x-4 group">
+                    <div class="w-20 h-20 rounded-2xl flex items-center justify-center group-hover:scale-105 transition-transform">
+                        <img src="./logo/logo_bg.png" alt="MOVES Logo" class="w-18 h-18 object-contain" loading="lazy" />
+                    </div>
+                    <div class="flex flex-col">
+                        <span class="text-xl font-bold text-primary leading-tight">MOVES</span>
+                        <span class="text-base text-muted-foreground -mt-1">Mobile Veterinary Services</span>
+                    </div>
+                </a>
+
+                <div class="hidden md:flex items-center space-x-1">
+                    <a href="index.html" class="nav-link px-4 py-2 rounded-lg text-sm font-medium transition-all duration-200" data-page="home" data-i18n="nav.home">Home</a>
+                    <a href="about.html" class="nav-link px-4 py-2 rounded-lg text-sm font-medium transition-all duration-200" data-page="about" data-i18n="nav.about">About</a>
+                    <a href="gallery.html" class="nav-link px-4 py-2 rounded-lg text-sm font-medium transition-all duration-200" data-page="gallery" data-i18n="nav.gallery">Gallery</a>
+                    <a href="products.html" class="nav-link px-4 py-2 rounded-lg text-sm font-medium transition-all duration-200" data-page="products" data-i18n="nav.products">Products</a>
+                    <a href="news.html" class="nav-link px-4 py-2 rounded-lg text-sm font-medium transition-all duration-200" data-page="news" data-i18n="nav.news">News</a>
+                    <a href="ourteam.html" class="nav-link px-4 py-2 rounded-lg text-sm font-medium transition-all duration-200" data-page="team" data-i18n="nav.team">Our Team</a>
+                    <a href="career.html" class="nav-link px-4 py-2 rounded-lg text-sm font-medium transition-all duration-200" data-page="career" data-i18n="nav.career">Career</a>
+                    <a href="contact.html" class="nav-link px-4 py-2 rounded-lg text-sm font-medium transition-all duration-200" data-page="contact" data-i18n="nav.contact">Contact</a>
+                </div>
+
+                <div class="hidden md:block">
+                    <a href="contact.html">
+                        <button class="bg-secondary hover:bg-secondary/90 shadow-hover text-white px-4 py-2 rounded-lg font-medium transition-all duration-200" data-i18n="common.getHelpNow">
+                            Get Help Now
+                        </button>
+                    </a>
+                </div>
+
+                <button id="mobile-menu-btn" class="md:hidden p-2 rounded-lg hover:bg-accent transition-colors">
+                    <i data-lucide="menu" class="w-6 h-6"></i>
+                </button>
+            </div>
+
+            <div id="mobile-menu" class="md:hidden py-4 border-t border-border hidden">
+                <div class="flex flex-col space-y-2">
+                    <a href="index.html" class="mobile-nav-link px-4 py-3 rounded-lg text-sm font-medium transition-all duration-200" data-page="home" data-i18n="nav.home"></a>
+                    <a href="about.html" class="mobile-nav-link px-4 py-3 rounded-lg text-sm font-medium transition-all duration-200" data-page="about" data-i18n="nav.about"></a>
+                    <a href="gallery.html" class="mobile-nav-link px-4 py-3 rounded-lg text-sm font-medium transition-all duration-200" data-page="gallery" data-i18n="nav.gallery"></a>
+                    <a href="products.html" class="mobile-nav-link px-4 py-3 rounded-lg text-sm font-medium transition-all duration-200" data-page="products" data-i18n="nav.products"></a>
+                    <a href="news.html" class="mobile-nav-link px-4 py-3 rounded-lg text-sm font-medium transition-all duration-200" data-page="news" data-i18n="nav.news"></a>
+                    <a href="ourteam.html" class="mobile-nav-link px-4 py-3 rounded-lg text-sm font-medium transition-all duration-200" data-page="team" data-i18n="nav.team"></a>
+                    <a href="career.html" class="mobile-nav-link px-4 py-3 rounded-lg text-sm font-medium transition-all duration-200" data-page="career" data-i18n="nav.career"></a>
+                    <a href="contact.html" class="mobile-nav-link px-4 py-3 rounded-lg text-sm font-medium transition-all duration-200" data-page="contact" data-i18n="nav.contact"></a>
+                    <div class="pt-2">
+                        <a href="contact.html">
+                            <button class="w-full bg-secondary hover:bg-secondary/90 text-white px-4 py-2 rounded-lg font-medium transition-all duration-200" data-i18n="common.getHelpNow">
+                            </button>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="relative h-[500px] md:h-[600px] flex items-center">
+            <!-- Background Image with Overlay -->
+            <div class="absolute inset-0 z-0">
+                <img src="./herosection/gallery2.jpg" alt="MOVES Gallery" class="w-full h-full object-cover" loading="lazy" />
+                <div class="absolute inset-0 bg-black opacity-60"></div>
+            </div>
+            
+            <div class="container mx-auto px-4 text-center text-white relative z-10">
+                <h1 class="text-4xl md:text-6xl font-bold mb-6 drop-shadow-lg" data-i18n="gallery.heroTitle">Our Gallery</h1>
+                <p class="text-xl md:text-2xl max-w-3xl mx-auto drop-shadow-md" data-i18n="gallery.heroDescription">
+                    See our mobile veterinary team in action, caring for farm animals across rural communities
+                </p>
+            </div>
+        </section>
+
+        <!-- Photo Gallery -->
+      <section class="py-12 bg-background">
+    <div class="container mx-auto px-4">
+    <div class="relative min-h-[300px]"> <!-- Added wrapper with min-height -->
+  <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 sm:gap-6" id="gallery-container">
+    <!-- Loading spinner will be shown here initially -->
+    <div class="absolute inset-0 flex justify-center items-center">
+      <div class="loader ease-linear rounded-full border-4 border-t-4 border-gray-200 h-12 w-12"></div>
+    </div>
+  </div>
+</div>
+    </div>
+</section>
+
+
+
+        <!-- Connect With Us Section -->
+        <section class="py-16 bg-gradient-to-r from-red-50 to-red-100">
+            <div class="container mx-auto px-4 text-center">
+                <h2 class="text-3xl font-bold text-foreground mb-6" data-i18n="social.connectWithUs">Connect With Us</h2>
+                <p class="text-muted-foreground mb-8 max-w-2xl mx-auto" data-i18n="social.followSocialMedia">
+                    Follow us on social media for the latest updates and animal care tips
+                </p>
+                <div class="flex justify-center space-x-8 mb-10">
+                    <a href="https://www.facebook.com/share/16pRUP83fu/
+" class="group" target="_blank">
+                        <div class="w-16 h-16 bg-white rounded-full flex items-center justify-center shadow-md group-hover:shadow-lg transition-all duration-200">
+                            <i data-lucide="facebook" class="w-8 h-8 text-[#1877F2] group-hover:scale-110 transition-transform"></i>
+                        </div>
+                        <p class="mt-2 text-sm font-medium">Facebook</p>
+                    </a>
+                 <a href="https://www.linkedin.com/company/mobile-veterinery-services/" class="group" target="_blank">
+  <div class="w-16 h-16 bg-white rounded-full flex items-center justify-center shadow-md group-hover:shadow-lg transition-all duration-200">
+    <i data-lucide="linkedin" class="w-8 h-8 text-[#0077B5] group-hover:scale-110 transition-transform"></i>
+  </div>
+  <p class="mt-2 text-sm font-medium">LinkedIn</p>
+</a>
+                    <a href="https://www.instagram.com/movesvet?igsh=M245NDkzNWlvZWc3" class="group" target="_blank">
+                        <div class="w-16 h-16 bg-white rounded-full flex items-center justify-center shadow-md group-hover:shadow-lg transition-all duration-200">
+                            <i data-lucide="instagram" class="w-8 h-8 text-[#E1306C] group-hover:scale-110 transition-transform"></i>
+                        </div>
+                        <p class="mt-2 text-sm font-medium">Instagram</p>
+                    </a>
+                    <a href="https://youtube.com/@movesvet?si=hixHKa71jST5-RgD
+" class="group" target="_blank">
+                        <div class="w-16 h-16 bg-white rounded-full flex items-center justify-center shadow-md group-hover:shadow-lg transition-all duration-200">
+                            <i data-lucide="youtube" class="w-8 h-8 text-[#FF0000] group-hover:scale-110 transition-transform"></i>
+                        </div>
+                        <p class="mt-2 text-sm font-medium">YouTube</p>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="py-16 bg-gradient-hero">
+            <div class="container mx-auto px-4 text-center">
+                <div class="max-w-3xl mx-auto text-white">
+                    <h2 class="text-3xl md:text-4xl font-bold mb-6" data-i18n="gallery.needVetCareTitle">
+                        Need Veterinary Care for Your Farm Animals?
+                    </h2>
+                    <p class="text-lg md:text-xl opacity-90 mb-8" data-i18n="gallery.needVetCareText">
+                        Our mobile veterinary team is ready to provide professional care for your livestock. 
+                        Contact us for emergency care or schedule a routine checkup.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                        <a href="tel:+919157706566" class="bg-white text-primary hover:bg-white/90 px-6 py-3 rounded-lg font-medium transition-all duration-200 flex items-center justify-center">
+                            <i data-lucide="phone" class="w-5 h-5 mr-2"></i>
+                            <span data-i18n="gallery.callEmergency">Call Emergency: +91 9157706566</span>
+                        </a>
+                        <a href="contact.html">
+                            <button class="border-white text-white hover:bg-white/10 border px-6 py-3 rounded-lg font-medium transition-all duration-200 w-full">
+                                <span data-i18n="gallery.scheduleAppointment">Schedule Appointment</span>
+                            </button>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Language Selector Button -->
+   <button id="floating-language-selector" title="Change Language / भाषा बदलें" style="position: fixed; right: 16px; bottom: 80px; z-index: 9999; background-color: #dc2626; color: white; width: 48px; height: 48px; border-radius: 50%; border: none; box-shadow: 0 4px 12px rgba(0,0,0,0.3); display: flex; align-items: center; justify-content: center; font-weight: bold; font-size: 14px; cursor: pointer;">
+        🌐 EN
+    </button>
+
+    <!-- WhatsApp Fixed Button -->
+    <a href="https://wa.me/919157706566" target="_blank" class="fixed right-4 bottom-4 z-50 bg-red-500 hover:bg-red-600 text-white p-3 rounded-full shadow-lg transition-all duration-300 hover:scale-110">
+        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0020.885 3.488"/>
+        </svg>
+    </a>
+
+    <footer class="bg-card border-t border-border">
+        <div class="container mx-auto px-4 py-12">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="space-y-4">
+                   <div class="flex items-center space-x-5">
+                        <div class="w-28 h-28 rounded-2xl flex items-center justify-center">
+                            <img src="./logo/logo_bg.png" alt="MOVES Logo" class="w-28 h-28 object-contain" loading="lazy" />
+                        </div>
+                        <div>
+                            <h3 class="text-lg font-bold text-primary">MOVES</h3>
+                            <p class="text-xs text-muted-foreground" data-i18n="footer.mobileVetServices">Mobile Veterinary Services</p>
+                        </div>
+                    </div>
+                    <p class="text-sm text-muted-foreground" data-i18n="footer.description">
+                        Caring for your farm companions with professional mobile veterinary services across rural areas.
+                    </p>
+                    <div class="text-sm font-medium text-secondary" data-i18n="footer.tagline">
+                        "Caring for Your Farm Companions"
+                    </div>
+                </div>
+
+                <div class="space-y-4">
+                    <h4 class="text-lg font-semibold text-foreground" data-i18n="footer.quickLinks">Quick Links</h4>
+                    <div class="space-y-2">
+                        <a href="index.html" class="block text-sm text-muted-foreground hover:text-primary transition-colors" data-i18n="nav.home">Home</a>
+                        <a href="about.html" class="block text-sm text-muted-foreground hover:text-primary transition-colors" data-i18n="nav.about">About Us</a>
+                        <a href="gallery.html" class="block text-sm text-muted-foreground hover:text-primary transition-colors" data-i18n="nav.gallery">Gallery</a>
+                        <a href="products.html" class="block text-sm text-muted-foreground hover:text-primary transition-colors" data-i18n="nav.products">Products</a>
+                        <a href="news.html" class="block text-sm text-muted-foreground hover:text-primary transition-colors" data-i18n="nav.news">News</a>
+                        <a href="ourteam.html" class="block text-sm text-muted-foreground hover:text-primary transition-colors" data-i18n="nav.team">Our Team</a>
+                        <a href="career.html" class="block text-sm text-muted-foreground hover:text-primary transition-colors" data-i18n="nav.career">Career</a>
+                        <a href="contact.html" class="block text-sm text-muted-foreground hover:text-primary transition-colors" data-i18n="nav.contact">Contact</a>
+                    </div>
+                </div>
+
+                <div class="space-y-4">
+                    <h4 class="text-lg font-semibold text-foreground" data-i18n="footer.ourServices">Our Services</h4>
+                    <div class="space-y-2">
+                        <div class="text-sm text-muted-foreground" data-i18n="services.emergencyCare">Emergency Care</div>
+                        <div class="text-sm text-muted-foreground" data-i18n="services.healthCheckups">Health Checkups</div>
+                        <div class="text-sm text-muted-foreground" data-i18n="services.vaccination">Vaccination</div>
+                        <div class="text-sm text-muted-foreground" data-i18n="services.vetProducts">Vet Products</div>
+                        <div class="text-sm text-muted-foreground" data-i18n="services.nutritionConsultation">Nutrition Consultation</div>
+                        <div class="text-sm text-muted-foreground" data-i18n="services.diseasePrevention">Disease Prevention</div>
+                    </div>
+                </div>
+
+                <div class="space-y-4">
+                    <h4 class="text-lg font-semibold text-foreground" data-i18n="footer.contactInfo">Contact Info</h4>
+                    <div class="space-y-3">
+                       <div class="flex items-center space-x-3">
+                            <i data-lucide="phone" class="w-4 h-4 text-primary"></i>
+                            <a href="tel:+919157706566" class="text-sm text-muted-foreground hover:text-primary transition-colors">
+                                +91 9157706566
+                            </a>
+                        </div>
+                       <div class="flex items-center space-x-3">
+                            <i data-lucide="mail" class="w-4 h-4 text-primary"></i>
+                            <div class="flex flex-col">
+                                <a href="mailto:info@movesvet.com" class="text-sm text-muted-foreground hover:text-primary transition-colors">
+                                    info@movesvet.com
+                                </a>
+                                <a href="mailto:movesvet.mv@gmail.com" class="text-sm text-muted-foreground hover:text-primary transition-colors">
+                                    movesvet.mv@gmail.com
+                                </a>
+                            </div>
+                        </div>
+                       <div class="flex items-start space-x-3">
+                            <i data-lucide="map-pin" class="w-4 h-4 text-primary mt-0.5"></i>
+                            <span class="text-sm text-muted-foreground" data-i18n="footer.address"></span>
+                        </div>
+                        <div class="flex items-center space-x-3">
+                            <i data-lucide="clock" class="w-4 h-4 text-primary"></i>
+                            <span class="text-sm text-muted-foreground" data-i18n="footer.emergencyHours">24/7 Emergency Care</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mt-12 pt-8 border-t border-border">
+                <div class="flex flex-col sm:flex-row justify-between items-center space-y-4 sm:space-y-0">
+                    <p class="text-sm text-muted-foreground" data-i18n="footer.copyright">
+                        © 2025 MOVES - Mobile Veterinary Services. All rights reserved.
+                    </p>
+                   <div class="text-sm text-muted-foreground">
+                        <span data-i18n="footer.developedBy">Developed by</span> 
+                        <a href="https://vamsatech.com" target="_blank" rel="noopener noreferrer" class="font-semibold text-primary hover:underline">
+                            VAMSA Tech
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+    <script src="https://unpkg.com/i18next@latest/dist/umd/i18next.min.js"></script>
+    <script src="i18n.js"></script>
+    <script src="script.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            lucide.createIcons();
+        });
+    </script>
+    
+
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  const container = document.getElementById('gallery-container');
+  const spinnerHtml = `
+    <div class="absolute inset-0 flex justify-center items-center">
+      <div class="loader ease-linear rounded-full border-4 border-t-4 border-gray-200 h-12 w-12"></div>
+    </div>
+  `;
+  
+  // Show loading spinner initially
+  container.innerHTML = spinnerHtml;
+
+  // Fetch gallery data from your API
+  fetch(GALLERY_API_URL)
+    .then(response => response.json())
+    .then(data => {
+      // Clear the loading spinner
+      container.innerHTML = '';
+      
+      // Create a gallery item for each image
+      data.data.forEach(galleryItem => {
+        const galleryDiv = document.createElement('div');
+        galleryDiv.className = 'group rounded-lg overflow-hidden shadow-md hover:shadow-lg transition-all duration-300';
+        
+        galleryDiv.innerHTML = `
+          <img src="${galleryItem.url}" alt="${galleryItem.alt || 'Gallery image'}" 
+               class="w-full h-64 sm:h-72 object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
+        `;
+        
+        container.appendChild(galleryDiv);
+      });
+    })
+    .catch(error => {
+      console.error('Error fetching gallery:', error);
+      container.innerHTML = `
+        <div class="absolute inset-0 flex justify-center items-center text-muted-foreground">
+          Failed to load gallery. Please try again later.
+        </div>
+      `;
+    });
+});
+</script>
+<script src="config.js"></script>
+</body>
+</html>
